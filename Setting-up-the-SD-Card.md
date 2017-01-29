@@ -1,7 +1,7 @@
 There were a couple of places we had to go to setup the Odroid:
 
 We used the most recent image from here and have tested both the minimal and lubuntu images.
-Download the image you want and extract it using: xz -d <image_file.xz>
+Download the image you want and extract it using: `xz -d <image_file.xz>`
 note: I like to move the image file to another directory so I know where it is before I extract it.
 We followed these raspberry pi instructions to flash the SD card with the image. Just use the odroid image you downloaded in place of the raspian image in the instructions.
 these odroid instructions specifically reference the odroid, but they have some commands that weren’t working and are generally less clear.
