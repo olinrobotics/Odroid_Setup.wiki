@@ -1,6 +1,6 @@
 ## Using GPIO Pins on the ODROID
 
-![pinout](images/odroid_pins.png)
+![pinout](https://github.com/olinrobotics/Odroid_Setup/blob/master/odroid_pins.png?raw=true)
 
 ### CLI
 
