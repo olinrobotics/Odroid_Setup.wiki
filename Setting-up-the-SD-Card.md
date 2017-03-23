@@ -1,3 +1,16 @@
+## Using our image:
+After setting up the Odroid XU-4, we made an image which has a bunch of things already setup and installed, including ROS, opencv, and a clone of this github repository.
+
+This image is saved as a `.gz` file (currently `funrobo_image.gz`, and it can be copied to the Odroid's emmc card using the following command:
+```
+gzip -dc <filepath to image.gz> | sudo dd bs=4M of=<filepath to emmc card>
+```
+For example, if I am in the directory with the image file and the emmc card is in `/dev/disk/by-id/mmc-SDW32G_0x99d850c0`, I would copy the image to the emmc card with the follwoing command:
+```
+gzip -dc funrobo_image.gz | sudo dd bs=4M of=/dev/disk/by-id/mmc-SDW32G_0x99d850c0
+```
+
+## Original Setup:
 There were a couple of places we had to go to setup the Odroid:
 
 * We used the most recent image [from here](http://east.us.odroid.in/ubuntu_14.04lts/) and have tested both the minimal and lubuntu images.
