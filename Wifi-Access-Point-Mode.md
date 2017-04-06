@@ -1,3 +1,7 @@
+## Important note from IT
+when using a wifi access point, there can be no connection between the access point an the Olin network including through another computer: basically you cannot simultaneously use an access point and connect to the internet on Olin's campus.
+
+Also, if you create an access point, you need to tell IT what the essid is.
 
 ## References
 
