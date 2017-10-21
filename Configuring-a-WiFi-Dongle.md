@@ -3,7 +3,7 @@
 When configuring WiFi on an ODROID, there are two routes you can go:
 
 1. **Static IP**: I need to make sure the IP address doesn't change, because I'm going to be connecting to the ODROID from another computer, and I won't always have a screen connected to the ODROID to check its IP address.
-2. **DHCP**: I don't care if the IP address changes, I just want to get connected to WiFi ASAP!
+2. **DHCP**: I don't care if the IP address changes every so often after restarting, I just want to get connected to WiFi ASAP!
 
 Route 1 is more robust, but Route 2 is faster to get going and less error-prone. Both routes require the stuff in the Getting Started section, so complete that first and then skip to the applicable section for the rest of the setup process.
 
