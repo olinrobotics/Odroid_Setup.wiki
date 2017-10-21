@@ -32,7 +32,7 @@ If you've got a new ODROID (or just a new microSD or eMMC card) or just want to 
 
 ## Powering an ODROID
 
-The nominal operating voltage for an ODROID is 5V, with a recommended range of around 4.8-5.2V. The power source must be capable of providing 4A.
+The nominal operating voltage for an ODROID is 5V, with a recommended range of around 4.8-5.2V. The power source must be capable of providing 4A (the ODROID will get stuck in a reboot loop if it is unable to draw 4A).
 
 ## External Resources
 
