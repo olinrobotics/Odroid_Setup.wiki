@@ -36,7 +36,7 @@ The nominal operating voltage for an ODROID is 5V, with a recommended range of a
 
 ## External Resources
 
-* [(Longer) guide to flashing OS images to SD cards](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
+* [(Longer) guide to flashing OS images to SD cards](https://wiki.odroid.com/troubleshooting/odroid_flashing_tools)
 * [ARM ROS installation guide](http://wiki.ros.org/indigo/Installation/UbuntuARM)
 * [ROS setup shell scripts repository](https://github.com/olinrobotics/Odroid_Setup)
 * [Reformatting bricked SD cards - Windows/Mac](https://www.sdcard.org/downloads/formatter_4/index.html)
