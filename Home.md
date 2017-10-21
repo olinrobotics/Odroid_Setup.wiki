@@ -28,7 +28,7 @@ If you've got a new ODROID (or just a new microSD or eMMC card) or just want to 
 
 4. Open Etcher, select the image, select the microSD/eMMC card, and flash the image!
 
-5. Once it finishes, pop the card back into the ODROID and power it up. If you've got a GUI, the username is `odroid` and the password is `odroid`. If you've got an XU4, the username is `root` and the password is `odroid`.
+5. Once it finishes, pop the card back into the ODROID and power it up. Enter the default username and password (listed at the top of this page).
 
 ## Powering an ODROID
 
