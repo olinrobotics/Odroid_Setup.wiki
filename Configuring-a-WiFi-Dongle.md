@@ -11,7 +11,7 @@ As a side note, the way that Olin's networking works is that devices on OLIN (Wi
 
 ## Getting Started
 
-1. Open up a Terminal window.
+1. Open up a Terminal window. **Note**: If you're logged in as `root`, you should drop the `sudo` prefix from all these commands (`sudo` stands for "superuser do" and `root` is already a superuser).
 
 2. Install the prerequisite software (if you get a "Resource unavailable" message, try rebooting):
 
@@ -65,6 +65,7 @@ Before configuring the ODROID's static IP address, you'll need to find an unused
 
     ```bash
     sudo echo -e "\nnameserver 8.8.8.8\nnameserver 8.8.4.4\n" >> /etc/resolv.conf
+    sudo echo -e "\nnameserver 8.8.8.8\nnameserver 8.8.4.4\n" >> /etc/resolvconf/resolv.conf.d/head
     ```
 
 12. Restart your wireless:
@@ -105,6 +106,7 @@ If Step 16 received a reply from Google, then you're set! If not, try restarting
 
     ```bash
     sudo echo -e "\nnameserver 8.8.8.8\nnameserver 8.8.4.4\n" >> /etc/resolv.conf
+    sudo echo -e "\nnameserver 8.8.8.8\nnameserver 8.8.4.4\n" >> /etc/resolvconf/resolv.conf.d/head
     ```
 
 8. Restart your wireless:
