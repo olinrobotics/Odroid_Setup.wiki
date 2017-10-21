@@ -33,7 +33,7 @@ As a side note, the way that Olin's networking works is that devices on OLIN (Wi
 
 ## Using a Static IP Address
 
-Follow this section if you want to assign a static (i.e. unchanging, constant) IP address to your ODROID.
+Follow this section if you want to assign a static (i.e. unchanging, constant) IP address to your ODROID. Keep in mind that IP addresses are subnet-specific, meaning if you go to another location on campus that uses a different WiFi access point, you might have trouble getting your desired IP address and thus experience connectivity issues. This is not a confirmed phenomenon, so simply keep it in mind as a possible failure mode in case you start experiencing problems.
 
 Before configuring the ODROID's static IP address, you'll need to find an unused IP address that you can use for it. You'll need to do this on **your laptop** before you can finish configuring the ODROID.
 
@@ -89,6 +89,8 @@ Before configuring the ODROID's static IP address, you'll need to find an unused
 If Step 16 received a reply from Google, then you're set! If not, try restarting the ODROID and repeating Step 16. If you're still unable to ping any devices/servers outside Olin's network, find someone nearby to help or email kyle.combes@students.
 
 ## Using DHCP (Automatic IP Assignment)
+
+DHCP stands for "Dynamic Host Configuration Protocol," and it is the method you should use if you don't care about the IP address potentially changing from time to time after a system reboot. As you can see, it requires fewer steps than the section above, and it'll *potentially* be more robust if you're changing WiFi access points, such as by walking around campus (this is unverified, though).
 
 5. Configure the WiFi card by saving configuration information to `/etc/network/interfaces`. (If you want to connect to a network other than OLIN-ROBOTICS, just substitute in a different network name and WiFi password.)
 
