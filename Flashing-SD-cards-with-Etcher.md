@@ -21,6 +21,10 @@ sudo chmod u+x /usr/local/bin/etcher/etcher*.AppImage # Make the file executable
 
 You're lucky: it's just a standard installer. You should still switch to Linux though.
 
+#### macOS
+
+Also just a standard program. You can run it directly from the mounted image or copy it to your Applications folder.
+
 ## Flashing an image
 
 1. Click the *Select image* button.
