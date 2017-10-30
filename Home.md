@@ -24,9 +24,9 @@ If you've got a new ODROID (or just a new microSD or eMMC card) or just want to 
    * Windows: Download and install [7-Zip](http://www.7-zip.org/download.html) if you don't have something that can unzip it already.
    * Ubuntu: Open Terminal, type `cd ~/Downloads` and then `unxz ubuntu*.img.xz`.
 
-3. Download and install [Etcher](https://etcher.io/), which is a free program for flashing disk images to disks.
+3. Download [Etcher](https://etcher.io/), which is a free program for flashing disk images to disks. Check out [this page](https://github.com/olinrobotics/Odroid_Setup/wiki/Flashing-SD-cards-with-Etcher) if you're using Linux (the installation process isn't obvious).
 
-4. Open Etcher, select the image, select the microSD/eMMC card, and flash the image!
+4. Open Etcher, select the image you downloaded, select the microSD/eMMC card, and flash the image!
 
 5. Once it finishes, pop the card back into the ODROID and power it up. Enter the default username and password (listed at the top of this page).
 
