@@ -2,28 +2,21 @@ Historically, flashing SD cards has been a bit of a pain in the @$$. The open-so
 
 ## Installing Etcher
 
-Click the blue download button at [etcher.io](https://etcher.io/).
-
-#### Linux (e.g. Ubuntu)
+#### Debian-based Linux (e.g. Ubuntu)
 
 Run the following in a terminal, entering your password when it asks:
 
 ```bash
-unzip ~/Downloads/etcher*.zip # Unzip the download
-sudo mkdir /usr/local/bin/etcher # Make a folder in /usr/local/bin to keep the executable in
-sudo mv ~/Downloads/etcher*.AppImage /usr/local/bin/etcher # Move the executable there
-sudo chmod u+x /usr/local/bin/etcher/etcher*.AppImage # Make the file executable
-/usr/local/bin/etcher/etcher*.AppImage # Run the program
+echo "deb https://dl.bintray.com/resin-io/debian stable etcher" | sudo tee /etc/apt/sources.list.d/etcher.list
+sudo apt-key adv --keyserver hkp://pgp.mit.edu:80 --recv-keys 379CE192D401AB61
+sudo apt-get update
+sudo apt-get install etcher-electron
 ```
-(You'll need to press Enter to run the last line.) When it asks you if you'd like to add a desktop shortcut, say yes. Then you'll be able to launch it like any other program on your computer.
+You can then find Etcher in the "start menu" like you would any other application on your computer.
 
-#### Windows
+#### macOS and Windows
 
-You're lucky: it's just a standard installer. You should still switch to Linux though.
-
-#### macOS
-
-Also just a standard program. You can run it directly from the mounted image or copy it to your Applications folder.
+Go to [etcher.io](https://etcher.io/) and click the blue download button at the top of the page. Then install it like you would any other program.
 
 ## Flashing an image
 
